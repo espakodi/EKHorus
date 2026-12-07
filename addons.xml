@@ -18,7 +18,7 @@
           </assets>
       </extension>
   </addon>
-  <addon id="script.module.horus" name="EKHorus" version="2.5.0" provider-name="RubénSDFA1laberot">
+  <addon id="script.module.horus" name="EKHorus" version="2.5.1" provider-name="RubénSDFA1laberot">
     <requires>
         <import addon="xbmc.python" version="3.0.0" />
         <import addon="script.module.pyqrcode" />
