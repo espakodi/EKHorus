@@ -18,41 +18,41 @@
           </assets>
       </extension>
   </addon>
-  <addon id="script.module.horus" name="EKHorus" version="2.0.1" provider-name="RubénSDFA1laberot">
-      <requires>
-          <import addon="xbmc.python" version="3.0.0" />
-          <import addon="script.module.pyqrcode" />
-      </requires>
-      <extension point="xbmc.python.pluginsource" library="default.py">
-          <provides>executable</provides>
-      </extension>
-      <!-- Behind the plugin on purpose: Kodi takes the addon's type and library from the first
-           extension, and with the service first every plugin://script.module.horus address would
-           run the service. With "Guardar todo" off it ends at once (lib/playback_watch.py). -->
-      <extension point="xbmc.service" library="service.py"/>
-      <extension point="xbmc.addon.metadata">
-          <summary lang="es_ES">Reproductor AceStream para Kodi</summary>
-          <summary lang="en_GB">AceStream player for Kodi</summary>
-          <description>EKHorus: reproductor AceStream para Kodi, basado en Horus (Caperucitaferoz) y adaptado para EspaKodi por RubénSDFA1laberot (una vez instalado el addon, el historial de cambios sale aquí mismo al pulsar).
+  <addon id="script.module.horus" name="EKHorus" version="2.5.0" provider-name="RubénSDFA1laberot">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0" />
+        <import addon="script.module.pyqrcode" />
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="default.py">
+        <provides>executable</provides>
+    </extension>
+    <!-- Behind the plugin on purpose: Kodi takes the addon's type and library from the first
+         extension, and with the service first every plugin://script.module.horus address would
+         run the service. With "Guardar todo" off it ends at once (lib/playback_watch.py). -->
+    <extension point="xbmc.service" library="service.py"/>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="es_ES">Reproductor AceStream para Kodi</summary>
+        <summary lang="en_GB">AceStream player for Kodi</summary>
+        <description>EKHorus: reproductor AceStream para Kodi, basado en Horus (Caperucitaferoz) y adaptado para EspaKodi por RubénSDFA1laberot (pulsa para ver los cambios).
 
-  "Señor de sus ojos"
-  "Unificador de las dos tierras"
-  "Señor de las estrellas circumpolares"
-  "El de los dos ojos"
-          </description>
-          <disclaimer>EKHorus no incluye, no aloja y no distribuye ningún enlace ni ningún contenido. Es un reproductor.
+"Señor de sus ojos"
+"Unificador de las dos tierras"
+"Señor de las estrellas circumpolares"
+"El de los dos ojos"
+        </description>
+        <disclaimer>EKHorus no incluye, no aloja y no distribuye ningún enlace ni ningún contenido. Es un reproductor.
 
-  El catálogo de canales que se ve dentro del addon no es de EKHorus ni de EspaKodi. Lo publica el motor que cada usuario tenga instalado en su aparato, sea la aplicación oficial de AceStream o sea AceServe, y es ese motor quien lo mantiene, lo actualiza y lo sirve. EKHorus se limita a mostrar lo que el motor le contesta: ni EKHorus ni EspaKodi eligen qué canales aparecen ahí, ni pueden quitarlos, ni responden de ellos. Lo mismo vale para la lista propia de AceServe y para las listas y enlaces que aporte cada usuario.
+El catálogo de canales que se ve dentro del addon no es de EKHorus ni de EspaKodi. Lo publica el motor que cada usuario tenga instalado en su aparato, sea la aplicación oficial de AceStream o sea AceServe, y es ese motor quien lo mantiene, lo actualiza y lo sirve. EKHorus se limita a mostrar lo que el motor le contesta: ni EKHorus ni EspaKodi eligen qué canales aparecen ahí, ni pueden quitarlos, ni responden de ellos. Lo mismo vale para la lista propia de AceServe y para las listas y enlaces que aporte cada usuario.
 
-  La tecnología AceStream es legal. La legalidad de un contenido concreto depende de sus derechos de emisión y es responsabilidad de quien lo reproduce.</disclaimer>
-          <license>GPL-3.0-or-later</license>
-          <platform>all</platform>
-          <assets>
-                <icon>icon.png</icon>
-                <fanart>fanart.jpg</fanart>
-          </assets>
-          <forum>https://t.me/espakodi</forum>
-          <website>https://espatv.github.io/ekstreaming</website>
-      </extension>
-  </addon>
+La tecnología AceStream es legal. La legalidad de un contenido concreto depende de sus derechos de emisión y es responsabilidad de quien lo reproduce.</disclaimer>
+        <license>GPL-3.0-or-later</license>
+        <platform>all</platform>
+        <assets>
+              <icon>icon.png</icon>
+              <fanart>fanart.jpg</fanart>
+        </assets>
+        <forum>https://t.me/espakodi</forum>
+        <website>https://espatv.github.io/ekstreaming</website>
+    </extension>
+</addon>
 </addons>
